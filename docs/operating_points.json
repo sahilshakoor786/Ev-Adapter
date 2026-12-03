@@ -1,0 +1,65 @@
+[
+ {
+  "Vbat": 35,
+  "Iout": 60.0,
+  "Pout_kW": 2.12,
+  "Vbus_req": 248.0,
+  "Iin": 8.86,
+  "Pin_kW": 2.19,
+  "loss_W": 94.0
+ },
+ {
+  "Vbat": 40,
+  "Iout": 60.0,
+  "Pout_kW": 2.42,
+  "Vbus_req": 283.0,
+  "Iin": 8.85,
+  "Pin_kW": 2.5,
+  "loss_W": 102.0
+ },
+ {
+  "Vbat": 45,
+  "Iout": 60.0,
+  "Pout_kW": 2.72,
+  "Vbus_req": 318.0,
+  "Iin": 8.85,
+  "Pin_kW": 2.81,
+  "loss_W": 109.0
+ },
+ {
+  "Vbat": 50,
+  "Iout": 60.0,
+  "Pout_kW": 3.02,
+  "Vbus_req": 353.0,
+  "Iin": 8.84,
+  "Pin_kW": 3.12,
+  "loss_W": 117.0
+ },
+ {
+  "Vbat": 51.8,
+  "Iout": 60.0,
+  "Pout_kW": 3.13,
+  "Vbus_req": 365.0,
+  "Iin": 8.84,
+  "Pin_kW": 3.23,
+  "loss_W": 120.0
+ },
+ {
+  "Vbat": 55,
+  "Iout": 60.0,
+  "Pout_kW": 3.32,
+  "Vbus_req": 388.0,
+  "Iin": 8.84,
+  "Pin_kW": 3.42,
+  "loss_W": 125.0
+ },
+ {
+  "Vbat": 58.8,
+  "Iout": 56.1,
+  "Pout_kW": 3.32,
+  "Vbus_req": 414.0,
+  "Iin": 8.27,
+  "Pin_kW": 3.42,
+  "loss_W": 122.0
+ }
+]

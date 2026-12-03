@@ -1,0 +1,83 @@
+===== scenario: normal =====
+t=    0.00s SLEEP       NONE     SOC= 20.0% Vbat= 48.7 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    1.01s IDLE        NONE     SOC= 20.0% Vbat= 48.7 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    1.51s LEV_READY   NONE     SOC= 20.0% Vbat= 48.7 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    5.01s CCS_PLUGGED NONE     SOC= 20.0% Vbat= 48.7 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    5.51s SLAC        NONE     SOC= 20.0% Vbat= 48.7 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    8.51s SESSION     NONE     SOC= 20.0% Vbat= 48.7 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   14.01s PARAM       NONE     SOC= 20.0% Vbat= 48.7 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   14.03s CABLECHECK  NONE     SOC= 20.0% Vbat= 48.7 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   19.05s PRECHARGE   NONE     SOC= 20.0% Vbat= 48.7 Vin= 500.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV= 347.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   19.55s POWER_UP    NONE     SOC= 20.0% Vbat= 48.7 Vin= 351.9 Vdc= 351.9 Vout=  0.0 Iout=  0.0 TgtV= 347.0 TgtI= 2.00 K3K1K2=111 SSR=0 DIS=0
+t=   19.77s CHARGING    NONE     SOC= 20.0% Vbat= 48.7 Vin= 348.1 Vdc= 348.1 Vout= 48.3 Iout=  0.0 TgtV= 347.0 TgtI= 2.00 K3K1K2=011 SSR=1 DIS=0
+t=  600.00s CHARGING    NONE     SOC= 32.6% Vbat= 53.0 Vin= 377.1 Vdc= 377.1 Vout= 53.0 Iout= 60.0 TgtV= 377.1 TgtI= 9.92 K3K1K2=011 SSR=1 DIS=0
+t= 1200.00s CHARGING    NONE     SOC= 46.1% Vbat= 54.7 Vin= 388.9 Vdc= 388.9 Vout= 54.7 Iout= 60.0 TgtV= 388.9 TgtI= 9.92 K3K1K2=011 SSR=1 DIS=0
+t= 1800.00s CHARGING    NONE     SOC= 59.8% Vbat= 56.4 Vin= 400.6 Vdc= 400.6 Vout= 56.4 Iout= 58.5 TgtV= 400.6 TgtI= 9.69 K3K1K2=011 SSR=1 DIS=0
+t= 2400.00s CHARGING    NONE     SOC= 73.6% Vbat= 58.0 Vin= 412.2 Vdc= 412.2 Vout= 58.0 Iout= 56.9 TgtV= 412.2 TgtI= 9.43 K3K1K2=011 SSR=1 DIS=0
+t= 2979.12s STOPPING    NONE     SOC= 79.9% Vbat= 56.4 Vin= 400.5 Vdc= 400.5 Vout= 56.4 Iout=  2.0 TgtV= 400.5 TgtI= 0.62 K3K1K2=011 SSR=1 DIS=0
+t= 2979.40s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.2 Vdc= 400.2 Vout= 56.3 Iout=  0.5 TgtV= 400.0 TgtI= 0.00 K3K1K2=011 SSR=0 DIS=0
+t= 2979.43s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.2 Vdc= 399.9 Vout= 53.0 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=001 SSR=0 DIS=1
+t= 2979.54s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.0 Vdc=  23.9 Vout= 42.4 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=001 SSR=0 DIS=1
+t= 2979.55s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.0 Vdc=  18.5 Vout= 41.6 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t= 2979.62s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.0 Vdc=  18.5 Vout= 36.1 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=100 SSR=0 DIS=0
+t= 2980.60s DONE        NONE     SOC= 79.9% Vbat= 56.3 Vin=   8.3 Vdc=  17.9 Vout=  5.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t= 2983.62s IDLE        NONE     SOC= 79.9% Vbat= 56.3 Vin=   0.0 Vdc=  16.2 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+
+Energy to pack 2.40 kWh, final SOC 79.9 % | discharge energy in Rdis 1.81 J, Q9 on-time 120 ms | weld test: K1 OK, K2 OK
+Bus target check: Vout 35 V -> 251 V, 51.8 V -> 369 V, 58.8 V -> 418 V
+
+===== scenario: weld_k1 =====
+*** fault injection: K1 welded ***
+t=    0.00s SLEEP       NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    1.01s IDLE        NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    1.51s LEV_READY   NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    5.01s CCS_PLUGGED NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    5.51s SLAC        NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    8.51s SESSION     NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   14.01s PARAM       NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   14.03s CABLECHECK  NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   19.05s PRECHARGE   NONE     SOC= 74.0% Vbat= 55.5 Vin= 500.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV= 394.7 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   19.50s POWER_UP    NONE     SOC= 74.0% Vbat= 55.5 Vin= 399.4 Vdc= 399.4 Vout=  0.0 Iout=  0.0 TgtV= 394.7 TgtI= 2.00 K3K1K2=111 SSR=0 DIS=0
+t=   19.72s CHARGING    NONE     SOC= 74.0% Vbat= 55.5 Vin= 395.7 Vdc= 395.7 Vout= 55.0 Iout=  0.0 TgtV= 394.7 TgtI= 2.00 K3K1K2=011 SSR=1 DIS=0
+t=  580.51s STOPPING    NONE     SOC= 79.9% Vbat= 56.4 Vin= 400.5 Vdc= 400.5 Vout= 56.4 Iout=  2.0 TgtV= 400.5 TgtI= 0.62 K3K1K2=011 SSR=1 DIS=0
+t=  580.79s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.2 Vdc= 400.2 Vout= 56.3 Iout=  0.5 TgtV= 400.0 TgtI= 0.00 K3K1K2=011 SSR=0 DIS=0
+t=  580.82s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.2 Vdc= 400.2 Vout= 53.0 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=001 SSR=0 DIS=1
+t=  580.84s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.1 Vdc= 400.1 Vout= 50.9 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=001 SSR=0 DIS=0
+t=  580.93s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.0 Vdc= 400.0 Vout= 42.4 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=001 SSR=0 DIS=0
+t=  580.97s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.0 Vdc= 399.6 Vout= 39.1 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=1
+t=  581.01s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.0 Vdc= 143.5 Vout= 36.1 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=1
+t=  581.02s FAULT       WELD     SOC= 79.9% Vbat= 56.3 Vin= 399.9 Vdc= 111.1 Vout= 35.4 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=  581.03s FAULT       WELD     SOC= 79.9% Vbat= 56.3 Vin= 384.3 Vdc= 111.0 Vout= 34.7 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=1
+t=  581.10s FAULT       WELD     SOC= 79.9% Vbat= 56.3 Vin= 290.4 Vdc=  18.5 Vout= 30.1 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=  581.13s SAFE_STATE  WELD     SOC= 79.9% Vbat= 56.3 Vin= 257.6 Vdc=  18.5 Vout= 28.3 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+
+Energy to pack 0.24 kWh, final SOC 79.9 % | discharge energy in Rdis 4.23 J, Q9 on-time 140 ms | weld test: K1 WELDED, K2 OK
+Bus target check: Vout 35 V -> 251 V, 51.8 V -> 369 V, 58.8 V -> 418 V
+
+===== scenario: weld_k2 =====
+*** fault injection: K2 welded ***
+t=    0.00s SLEEP       NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    1.01s IDLE        NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    1.51s LEV_READY   NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    5.01s CCS_PLUGGED NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    5.51s SLAC        NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=    8.51s SESSION     NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   14.01s PARAM       NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   14.03s CABLECHECK  NONE     SOC= 74.0% Vbat= 55.5 Vin=   0.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   19.05s PRECHARGE   NONE     SOC= 74.0% Vbat= 55.5 Vin= 500.0 Vdc=   0.0 Vout=  0.0 Iout=  0.0 TgtV= 394.7 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=   19.50s POWER_UP    NONE     SOC= 74.0% Vbat= 55.5 Vin= 399.4 Vdc= 399.4 Vout=  0.0 Iout=  0.0 TgtV= 394.7 TgtI= 2.00 K3K1K2=111 SSR=0 DIS=0
+t=   19.72s CHARGING    NONE     SOC= 74.0% Vbat= 55.5 Vin= 395.7 Vdc= 395.7 Vout= 55.0 Iout=  0.0 TgtV= 394.7 TgtI= 2.00 K3K1K2=011 SSR=1 DIS=0
+t=  580.51s STOPPING    NONE     SOC= 79.9% Vbat= 56.4 Vin= 400.5 Vdc= 400.5 Vout= 56.4 Iout=  2.0 TgtV= 400.5 TgtI= 0.62 K3K1K2=011 SSR=1 DIS=0
+t=  580.79s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.2 Vdc= 400.2 Vout= 56.3 Iout=  0.5 TgtV= 400.0 TgtI= 0.00 K3K1K2=011 SSR=0 DIS=0
+t=  580.82s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.2 Vdc= 399.9 Vout= 53.0 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=001 SSR=0 DIS=1
+t=  580.93s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.0 Vdc=  23.9 Vout= 42.4 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=001 SSR=0 DIS=1
+t=  580.94s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.0 Vdc=  18.5 Vout= 41.6 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=  581.01s WELD_CHECK  NONE     SOC= 79.9% Vbat= 56.3 Vin= 400.0 Vdc= 399.9 Vout= 36.1 Iout=  0.0 TgtV= 399.9 TgtI= 0.00 K3K1K2=100 SSR=0 DIS=0
+t=  581.02s FAULT       WELD     SOC= 79.9% Vbat= 56.3 Vin= 399.9 Vdc= 399.9 Vout= 35.4 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+t=  581.03s FAULT       WELD     SOC= 79.9% Vbat= 56.3 Vin= 384.3 Vdc= 399.8 Vout= 34.7 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=1
+t=  581.13s SAFE_STATE  WELD     SOC= 79.9% Vbat= 56.3 Vin= 257.6 Vdc=  30.9 Vout= 28.3 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=1
+t=  581.15s SAFE_STATE  WELD     SOC= 79.9% Vbat= 56.3 Vin= 237.8 Vdc=  18.5 Vout= 27.2 Iout=  0.0 TgtV=   0.0 TgtI= 0.00 K3K1K2=000 SSR=0 DIS=0
+
+Energy to pack 0.24 kWh, final SOC 79.9 % | discharge energy in Rdis 3.61 J, Q9 on-time 240 ms | weld test: K1 OK, K2 WELDED
+Bus target check: Vout 35 V -> 251 V, 51.8 V -> 369 V, 58.8 V -> 418 V
+

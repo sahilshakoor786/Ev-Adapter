@@ -1,0 +1,3998 @@
+[
+ {
+  "object": "A01_Inlet_Housing",
+  "item": "A01",
+  "name": "CCS2 vehicle inlet housing (DC-only, IEC 62196-3 config FF)",
+  "part_no": "PA66-GF30 UL94 V-0, moulded",
+  "description": "Mating face for CCS2 charging connector; Type 2 section (CP, PP, PE populated; L1-L3/N unpopulated) + 2 DC wells; latch pocket for gun hook",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   -90.0
+  ],
+  "base": [
+   0.0,
+   0.0,
+   33.0
+  ],
+  "bbox_min": [
+   -70.0,
+   -52.0,
+   0.0
+  ],
+  "bbox_max": [
+   70.0,
+   52.0,
+   66.0
+  ],
+  "verts": 6416,
+  "material": "Inlet_PA66GF_Black"
+ },
+ {
+  "object": "A02_Pin_DCneg",
+  "item": "A02",
+  "name": "DC power contact pin Ø8 mm (DC-)",
+  "part_no": "CuZn, Ag-plated, Ø8 mm, 80 A",
+  "description": "DC- power contact; insulating touch-protection tip; crimp to 6 mm² HV lead",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -28.0,
+   -13.5,
+   36.0
+  ],
+  "bbox_min": [
+   -34.400001525878906,
+   -19.899999618530273,
+   8.0
+  ],
+  "bbox_max": [
+   -21.600000381469727,
+   -7.099999904632568,
+   64.0
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "A02_Pin_DCpos",
+  "item": "A02",
+  "name": "DC power contact pin Ø8 mm (DC+)",
+  "part_no": "CuZn, Ag-plated, Ø8 mm, 80 A",
+  "description": "DC+ power contact; insulating touch-protection tip; crimp to 6 mm² HV lead",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -28.0,
+   13.5,
+   36.0
+  ],
+  "bbox_min": [
+   -34.400001525878906,
+   7.099999904632568,
+   8.0
+  ],
+  "bbox_max": [
+   -21.600000381469727,
+   19.899999618530273,
+   64.0
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "A03_Pin_CP",
+  "item": "A03",
+  "name": "Control Pilot contact Ø3 mm (PWM + HomePlug GreenPHY PLC)",
+  "part_no": "CuZn, Ag-plated",
+  "description": "Control Pilot contact Ø3 mm (PWM + HomePlug GreenPHY PLC)",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   28.899999618530273,
+   -8.0,
+   36.5
+  ],
+  "bbox_min": [
+   26.5,
+   -10.399999618530273,
+   9.0
+  ],
+  "bbox_max": [
+   31.299999237060547,
+   -5.599999904632568,
+   64.0
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "A03_Pin_PP",
+  "item": "A03",
+  "name": "Proximity Pilot contact Ø3 mm (plug presence, ~1.5 kΩ in CCS2 plug)",
+  "part_no": "CuZn, Ag-plated",
+  "description": "Proximity Pilot contact Ø3 mm (plug presence, ~1.5 kΩ in CCS2 plug)",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   28.899999618530273,
+   8.0,
+   36.5
+  ],
+  "bbox_min": [
+   26.5,
+   5.599999904632568,
+   9.0
+  ],
+  "bbox_max": [
+   31.299999237060547,
+   10.399999618530273,
+   64.0
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "A03_Pin_PE",
+  "item": "A03",
+  "name": "Protective earth contact Ø6 mm (first-make / last-break)",
+  "part_no": "CuZn, Ag-plated",
+  "description": "Protective earth contact Ø6 mm (first-make / last-break)",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   15.0,
+   0.0,
+   35.0
+  ],
+  "bbox_min": [
+   10.199999809265137,
+   -4.800000190734863,
+   6.0
+  ],
+  "bbox_max": [
+   19.799999237060547,
+   4.800000190734863,
+   64.0
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "A04_PT1000_DCneg",
+  "item": "A04",
+  "name": "PT1000 temperature sensor on DC contact",
+  "part_no": "Pt1000 Class B (IEC 60751), clip-on",
+  "description": "Monitors DC pin temperature; derate >90 °C, stop >105 °C",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   -25.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -30.549999237060547,
+   -13.5,
+   56.25
+  ],
+  "bbox_min": [
+   -38.5,
+   -18.899999618530273,
+   47.5
+  ],
+  "bbox_max": [
+   -22.600000381469727,
+   -8.100000381469727,
+   65.0
+  ],
+  "verts": 168,
+  "material": "Insulator_White"
+ },
+ {
+  "object": "A04_PT1000_DCpos",
+  "item": "A04",
+  "name": "PT1000 temperature sensor on DC contact",
+  "part_no": "Pt1000 Class B (IEC 60751), clip-on",
+  "description": "Monitors DC pin temperature; derate >90 °C, stop >105 °C",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   -25.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -30.549999237060547,
+   13.5,
+   56.25
+  ],
+  "bbox_min": [
+   -38.5,
+   8.100000381469727,
+   47.5
+  ],
+  "bbox_max": [
+   -22.600000381469727,
+   18.899999618530273,
+   65.0
+  ],
+  "verts": 168,
+  "material": "Insulator_White"
+ },
+ {
+  "object": "A09_Inlet_Rating_Label",
+  "item": "A09",
+  "name": "Inlet rating marking",
+  "part_no": "Laser marking",
+  "description": "IEC 62196 rating marking",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   -90.0
+  ],
+  "base": [
+   0.11999988555908203,
+   -52.400001525878906,
+   24.204999923706055
+  ],
+  "bbox_min": [
+   -23.632497787475586,
+   -52.55000305175781,
+   22.454999923706055
+  ],
+  "bbox_max": [
+   23.872499465942383,
+   -52.25,
+   25.954999923706055
+  ],
+  "verts": 4056,
+  "material": "Label_White"
+ },
+ {
+  "object": "A05_Inlet_Lock_Actuator",
+  "item": "A05",
+  "name": "Inlet locking actuator 12 V (motor + feedback switch)",
+  "part_no": "12 V DC motor actuator, IEC 62196-3 lock",
+  "description": "Locks CCS2 gun latch during DC charging (DIN 70121 requirement); position feedback to CCU",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   60.0,
+   0.0,
+   25.0
+  ],
+  "base": [
+   53.0,
+   -4.5,
+   78.75
+  ],
+  "bbox_min": [
+   42.0,
+   -29.0,
+   64.0
+  ],
+  "bbox_max": [
+   64.0,
+   20.0,
+   93.5
+  ],
+  "verts": 168,
+  "material": "Relay_Case_Black"
+ },
+ {
+  "object": "A06_Lock_Bolt",
+  "item": "A06",
+  "name": "Lock bolt Ø5 mm",
+  "part_no": "Stainless steel 1.4305",
+  "description": "Driven by actuator into latch pocket, blocks gun hook",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   60.0,
+   0.0,
+   -10.0
+  ],
+  "base": [
+   47.0,
+   0.0,
+   35.75
+  ],
+  "bbox_min": [
+   43.5,
+   -3.5,
+   6.0
+  ],
+  "bbox_max": [
+   50.5,
+   3.5,
+   65.5
+  ],
+  "verts": 80,
+  "material": "Steel_Zinc"
+ },
+ {
+  "object": "A07_Inlet_Radial_Seal",
+  "item": "A07",
+  "name": "Inlet radial seal",
+  "part_no": "Silicone 50 ShA, IP54",
+  "description": "Seals inlet to housing skirt",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   70.0
+  ],
+  "base": [
+   0.0,
+   0.0,
+   45.5
+  ],
+  "bbox_min": [
+   -70.8499984741211,
+   -52.849998474121094,
+   43.5
+  ],
+  "bbox_max": [
+   70.8499984741211,
+   52.849998474121094,
+   47.5
+  ],
+  "verts": 1024,
+  "material": "Silicone_Seal_Red"
+ },
+ {
+  "object": "A08_Inlet_Signal_Connector",
+  "item": "A08",
+  "name": "Inlet signal connector 6-pos",
+  "part_no": "TE Micro MATE-N-LOK 6-pos",
+  "description": "CP, PP, PT1000 ×2, lock motor, lock feedback to CCU",
+  "subsystem": "CCS2 Vehicle Inlet Module",
+  "code": "A",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -190.0
+  ],
+  "ex2": [
+   0.0,
+   25.0,
+   20.0
+  ],
+  "base": [
+   52.0,
+   30.0,
+   69.0
+  ],
+  "bbox_min": [
+   42.0,
+   25.0,
+   61.5
+  ],
+  "bbox_max": [
+   62.0,
+   35.0,
+   76.5
+  ],
+  "verts": 104,
+  "material": "Relay_Case_White"
+ },
+ {
+  "object": "D01_Chassis_Base_Plate",
+  "item": "D01",
+  "name": "Chassis base plate 4 mm",
+  "part_no": "Al 6061-T6, 4 mm, CNC",
+  "description": "Structural base; bolts to inlet (4× M4) and carries brackets, HV junction board",
+  "subsystem": "Chassis & Thermal Management",
+  "code": "D",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -120.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   0.0,
+   68.0
+  ],
+  "bbox_min": [
+   -66.0,
+   -48.0,
+   66.0
+  ],
+  "bbox_max": [
+   66.0,
+   48.0,
+   70.0
+  ],
+  "verts": 904,
+  "material": "Aluminium_6061"
+ },
+ {
+  "object": "D02_Side_Bracket_L",
+  "item": "D02",
+  "name": "Side bracket 2 mm",
+  "part_no": "Al 5052, 2 mm sheet, bent",
+  "description": "Holds LLC board, CCU board and heatsink; ties to base plate",
+  "subsystem": "Chassis & Thermal Management",
+  "code": "D",
+  "qty": 1,
+  "ex1": [
+   -70.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -66.3499984741211,
+   -14.0,
+   160.0
+  ],
+  "bbox_min": [
+   -69.69999694824219,
+   -38.0,
+   70.0
+  ],
+  "bbox_max": [
+   -62.999996185302734,
+   10.0,
+   250.0
+  ],
+  "verts": 584,
+  "material": "Aluminium_6061"
+ },
+ {
+  "object": "D02_Side_Bracket_R",
+  "item": "D02",
+  "name": "Side bracket 2 mm",
+  "part_no": "Al 5052, 2 mm sheet, bent",
+  "description": "Holds LLC board, CCU board and heatsink; ties to base plate",
+  "subsystem": "Chassis & Thermal Management",
+  "code": "D",
+  "qty": 1,
+  "ex1": [
+   70.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   66.3499984741211,
+   -14.0,
+   160.0
+  ],
+  "bbox_min": [
+   62.999996185302734,
+   -38.0,
+   70.0
+  ],
+  "bbox_max": [
+   69.69999694824219,
+   10.0,
+   250.0
+  ],
+  "verts": 584,
+  "material": "Aluminium_6061"
+ },
+ {
+  "object": "D03_Heatsink",
+  "item": "D03",
+  "name": "Extruded fin heatsink 116×126 mm",
+  "part_no": "Al 6063-T5 extrusion, black anodised",
+  "description": "Cools primary MOSFETs and SR copper spreaders; vertical fin channels, forced air",
+  "subsystem": "Chassis & Thermal Management",
+  "code": "D",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   120.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   30.5,
+   171.0
+  ],
+  "bbox_min": [
+   -58.0,
+   11.0,
+   108.0
+  ],
+  "bbox_max": [
+   58.0,
+   50.0,
+   234.0
+  ],
+  "verts": 160,
+  "material": "Aluminium_Anodised_Black"
+ },
+ {
+  "object": "D04_Thermal_Pads",
+  "item": "D04",
+  "name": "Thermal interface pads",
+  "part_no": "Gap pad 3 W/mK, 1.0–1.5 mm, 6 kV",
+  "description": "Electrically isolating thermal path SR plates/MOSFETs → heatsink",
+  "subsystem": "Chassis & Thermal Management",
+  "code": "D",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   60.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -3.5,
+   10.300000190734863,
+   157.0
+  ],
+  "bbox_min": [
+   -57.0,
+   9.600000381469727,
+   111.0
+  ],
+  "bbox_max": [
+   50.0,
+   11.0,
+   203.0
+  ],
+  "verts": 16,
+  "material": "Thermal_Pad_Grey"
+ },
+ {
+  "object": "D05_Fan_1",
+  "item": "D05",
+  "name": "Axial fan 40×40×15 mm 12 V PWM",
+  "part_no": "40×40×15 mm, 12 V, 4-wire PWM + tach, IP55",
+  "description": "Draws air from rear-bottom intake up through heatsink fins, exhausts at shoulder grille",
+  "subsystem": "Chassis & Thermal Management",
+  "code": "D",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   120.0,
+   80.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   22.0
+  ],
+  "base": [
+   -24.0,
+   30.75,
+   243.5
+  ],
+  "bbox_min": [
+   -44.0,
+   10.5,
+   236.0
+  ],
+  "bbox_max": [
+   -4.0,
+   51.0,
+   251.0
+  ],
+  "verts": 688,
+  "material": "Fan_PBT_Black"
+ },
+ {
+  "object": "D05_Fan_2",
+  "item": "D05",
+  "name": "Axial fan 40×40×15 mm 12 V PWM",
+  "part_no": "40×40×15 mm, 12 V, 4-wire PWM + tach, IP55",
+  "description": "Draws air from rear-bottom intake up through heatsink fins, exhausts at shoulder grille",
+  "subsystem": "Chassis & Thermal Management",
+  "code": "D",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   120.0,
+   80.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   22.0
+  ],
+  "base": [
+   24.0,
+   30.75,
+   243.5
+  ],
+  "bbox_min": [
+   4.0,
+   10.5,
+   236.0
+  ],
+  "bbox_max": [
+   44.0,
+   51.0,
+   251.0
+  ],
+  "verts": 688,
+  "material": "Fan_PBT_Black"
+ },
+ {
+  "object": "D06_Fan_Bracket",
+  "item": "D06",
+  "name": "Fan bracket / air duct plate",
+  "part_no": "Al 5052, 2 mm",
+  "description": "Mounts fans, seals fin channel to fan inlets",
+  "subsystem": "Chassis & Thermal Management",
+  "code": "D",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   120.0,
+   80.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   45.0
+  ],
+  "base": [
+   0.0,
+   30.5,
+   252.10000610351562
+  ],
+  "bbox_min": [
+   -48.0,
+   10.5,
+   251.10000610351562
+  ],
+  "bbox_max": [
+   48.0,
+   50.5,
+   253.10000610351562
+  ],
+  "verts": 464,
+  "material": "Aluminium_6061"
+ },
+ {
+  "object": "B01_HV_Junction_PCB",
+  "item": "B01",
+  "name": "HV junction PCB (2 oz Cu, 4-layer)",
+  "part_no": "FR4 TG170, 2 oz, creepage ≥5 mm @ 500 V",
+  "description": "Carries input fuse, contactors, precharge, EMI filter, HV sensing dividers",
+  "subsystem": "HV Input Junction (fuse, contactors, precharge, EMI)",
+  "code": "B",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -60.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -11.0,
+   0.0,
+   74.80000305175781
+  ],
+  "bbox_min": [
+   -62.0,
+   -46.0,
+   74.0
+  ],
+  "bbox_max": [
+   40.0,
+   46.0,
+   75.60000610351562
+  ],
+  "verts": 384,
+  "material": "PCB_FR4_Green"
+ },
+ {
+  "object": "B02_HV_Fuse_F1",
+  "item": "B02",
+  "name": "HV input fuse F1 20 A 1000 VDC 10×38 mm",
+  "part_no": "Littelfuse 828 series 10×38 mm, 1000 VDC (or Eaton Bussmann EKM10)",
+  "description": "Short-circuit protection of DC+ input path",
+  "subsystem": "HV Input Junction (fuse, contactors, precharge, EMI)",
+  "code": "B",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -60.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   25.0
+  ],
+  "base": [
+   -34.0,
+   0.0,
+   82.80000305175781
+  ],
+  "bbox_min": [
+   -40.0,
+   -23.0,
+   75.6500015258789
+  ],
+  "bbox_max": [
+   -28.0,
+   23.0,
+   89.95000457763672
+  ],
+  "verts": 304,
+  "material": "Fuse_Ceramic"
+ },
+ {
+  "object": "B03_Contactor_K1",
+  "item": "B03",
+  "name": "HV main relay K1 (DC+) 30 A 450 VDC",
+  "part_no": "FCL (Fujitsu) FTR-E1 series, 12 V coil",
+  "description": "Isolates DC-link from inlet; open during CableCheck, closed after PreCharge",
+  "subsystem": "HV Input Junction (fuse, contactors, precharge, EMI)",
+  "code": "B",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -60.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   25.0
+  ],
+  "base": [
+   -4.0,
+   -24.0,
+   88.80000305175781
+  ],
+  "bbox_min": [
+   -14.0,
+   -40.0,
+   75.6500015258789
+  ],
+  "bbox_max": [
+   6.0,
+   -8.0,
+   101.95000457763672
+  ],
+  "verts": 64,
+  "material": "Relay_Case_Black"
+ },
+ {
+  "object": "B03_Contactor_K2",
+  "item": "B03",
+  "name": "HV main relay K2 (DC−) 30 A 450 VDC",
+  "part_no": "FCL (Fujitsu) FTR-E1 series, 12 V coil",
+  "description": "Isolates DC-link from inlet; open during CableCheck, closed after PreCharge",
+  "subsystem": "HV Input Junction (fuse, contactors, precharge, EMI)",
+  "code": "B",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -60.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   25.0
+  ],
+  "base": [
+   18.0,
+   -24.0,
+   88.80000305175781
+  ],
+  "bbox_min": [
+   8.0,
+   -40.0,
+   75.6500015258789
+  ],
+  "bbox_max": [
+   28.0,
+   -8.0,
+   101.95000457763672
+  ],
+  "verts": 64,
+  "material": "Relay_Case_Black"
+ },
+ {
+  "object": "B04_Precharge_Relay_K3",
+  "item": "B04",
+  "name": "Precharge relay K3",
+  "part_no": "Omron G9KJ (PCB, 1500 VDC precharge type)",
+  "description": "Connects DC-link via precharge resistor before K1/K2 close",
+  "subsystem": "HV Input Junction (fuse, contactors, precharge, EMI)",
+  "code": "B",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -60.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   25.0
+  ],
+  "base": [
+   2.0,
+   24.0,
+   88.5250015258789
+  ],
+  "bbox_min": [
+   -16.600000381469727,
+   15.5,
+   75.6500015258789
+  ],
+  "bbox_max": [
+   20.600000381469727,
+   32.5,
+   101.4000015258789
+  ],
+  "verts": 64,
+  "material": "Relay_Case_White"
+ },
+ {
+  "object": "B05_Precharge_Resistor",
+  "item": "B05",
+  "name": "Precharge resistor 100 Ω 35 W (TO-220)",
+  "part_no": "Thick-film power resistor TO-220, 100 Ω",
+  "description": "Limits inrush into 30 µF DC-link: τ = 3 ms, Ipk 4.2 A",
+  "subsystem": "HV Input Junction (fuse, contactors, precharge, EMI)",
+  "code": "B",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -60.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   25.0
+  ],
+  "base": [
+   28.0,
+   27.125,
+   84.6500015258789
+  ],
+  "bbox_min": [
+   21.0,
+   17.25,
+   75.6500015258789
+  ],
+  "bbox_max": [
+   35.0,
+   37.0,
+   93.6500015258789
+  ],
+  "verts": 56,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "B06_EMI_CM_Choke",
+  "item": "B06",
+  "name": "EMI common-mode choke 2×1 mH 20 A",
+  "part_no": "Nanocrystalline toroid CM choke",
+  "description": "Attenuates conducted emissions back into CCS charger (IEC 61851-21-2)",
+  "subsystem": "HV Input Junction (fuse, contactors, precharge, EMI)",
+  "code": "B",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -60.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   25.0
+  ],
+  "base": [
+   -52.0,
+   24.0,
+   89.4000015258789
+  ],
+  "bbox_min": [
+   -58.150001525878906,
+   10.5,
+   75.6500015258789
+  ],
+  "bbox_max": [
+   -45.849998474121094,
+   37.5,
+   103.1500015258789
+  ],
+  "verts": 1400,
+  "material": "Ferrite_Core"
+ },
+ {
+  "object": "B07_EMI_X_Y_Capacitors",
+  "item": "B07",
+  "name": "EMI X-caps 0.47 µF/630 V + Y-caps 2.2 nF Y2",
+  "part_no": "MKP X2 film + ceramic Y2",
+  "description": "Differential and common-mode filtering (Y-cap total kept small for CCS isolation monitor)",
+  "subsystem": "HV Input Junction (fuse, contactors, precharge, EMI)",
+  "code": "B",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -60.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   25.0
+  ],
+  "base": [
+   7.75,
+   4.0,
+   83.1500015258789
+  ],
+  "bbox_min": [
+   -22.0,
+   -35.0,
+   75.6500015258789
+  ],
+  "bbox_max": [
+   37.5,
+   43.0,
+   90.6500015258789
+  ],
+  "verts": 208,
+  "material": "Film_Cap_Yellow"
+ },
+ {
+  "object": "B08_HV_Sense_Isolated_Amps",
+  "item": "B08",
+  "name": "HV voltage sensing (inlet + DC-link)",
+  "part_no": "TI AMC3330 isolated amplifier ×2 + 4 MΩ divider strings",
+  "description": "Inlet & DC-link voltage for PreCharge match and welding detection",
+  "subsystem": "HV Input Junction (fuse, contactors, precharge, EMI)",
+  "code": "B",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -60.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   25.0
+  ],
+  "base": [
+   -37.5,
+   -23.0,
+   76.94999694824219
+  ],
+  "bbox_min": [
+   -51.75,
+   -41.150001525878906,
+   75.64999389648438
+  ],
+  "bbox_max": [
+   -23.25,
+   -4.850000381469727,
+   78.25
+  ],
+  "verts": 176,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "C01_LLC_Main_PCB",
+  "item": "C01",
+  "name": "LLC power board (4-layer, 3 oz outer)",
+  "part_no": "FR4 TG170, 4L, 3 oz, 120×142 mm",
+  "description": "Half-bridge LLC primary, transformers, synchronous rectifier, output filter, output SSR",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   4.199999809265137,
+   175.0
+  ],
+  "bbox_min": [
+   -60.0,
+   3.399996757507324,
+   104.0
+  ],
+  "bbox_max": [
+   60.0,
+   5.000002861022949,
+   246.0
+  ],
+  "verts": 432,
+  "material": "PCB_FR4_Green"
+ },
+ {
+  "object": "C02_DC_Link_Film_Cap_1",
+  "item": "C02",
+  "name": "DC-link film capacitor 15 µF / 600 VDC",
+  "part_no": "MKP DC-link film, 15 µF 600 V (TDK B3277x / KEMET C4AQ class)",
+  "description": "Input bus energy storage & ripple current for LLC half-bridge",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   -36.0,
+   -7.75,
+   124.0
+  ],
+  "bbox_min": [
+   -57.0,
+   -18.899999618530273,
+   109.0
+  ],
+  "bbox_max": [
+   -15.0,
+   3.3999996185302734,
+   139.0
+  ],
+  "verts": 64,
+  "material": "Film_Cap_Yellow"
+ },
+ {
+  "object": "C02_DC_Link_Film_Cap_2",
+  "item": "C02",
+  "name": "DC-link film capacitor 15 µF / 600 VDC",
+  "part_no": "MKP DC-link film, 15 µF 600 V (TDK B3277x / KEMET C4AQ class)",
+  "description": "Input bus energy storage & ripple current for LLC half-bridge",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   10.0,
+   -7.75,
+   124.0
+  ],
+  "bbox_min": [
+   -11.0,
+   -18.899999618530273,
+   109.0
+  ],
+  "bbox_max": [
+   31.0,
+   3.3999996185302734,
+   139.0
+  ],
+  "verts": 64,
+  "material": "Film_Cap_Yellow"
+ },
+ {
+  "object": "C03_Resonant_Cap_Cr1",
+  "item": "C03",
+  "name": "Resonant capacitor Cr 235 nF / 1000 V (split)",
+  "part_no": "Polypropylene MKP, high-current resonant type",
+  "description": "Split resonant capacitor; Cr total 470 nF, fr ≈ 72 kHz with Lr 10.5 µH",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   44.0,
+   -4.600000381469727,
+   124.0
+  ],
+  "bbox_min": [
+   40.5,
+   -12.600000381469727,
+   111.0
+  ],
+  "bbox_max": [
+   47.5,
+   3.4000000953674316,
+   137.0
+  ],
+  "verts": 56,
+  "material": "Film_Cap_Blue"
+ },
+ {
+  "object": "C03_Resonant_Cap_Cr2",
+  "item": "C03",
+  "name": "Resonant capacitor Cr 235 nF / 1000 V (split)",
+  "part_no": "Polypropylene MKP, high-current resonant type",
+  "description": "Split resonant capacitor; Cr total 470 nF, fr ≈ 72 kHz with Lr 10.5 µH",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   52.0,
+   -4.600000381469727,
+   124.0
+  ],
+  "bbox_min": [
+   48.5,
+   -12.600000381469727,
+   111.0
+  ],
+  "bbox_max": [
+   55.5,
+   3.4000000953674316,
+   137.0
+  ],
+  "verts": 56,
+  "material": "Film_Cap_Blue"
+ },
+ {
+  "object": "C04_LLC_Transformer_T1",
+  "item": "C04",
+  "name": "LLC transformer T1 PQ35/28 (parallel pair)",
+  "part_no": "PQ35/28 ferrite (DMR95/N97), Np:Ns = 14:4, triple-insulated Litz primary, Cu-foil secondary",
+  "description": "Galvanic isolation (reinforced, 4 kV) & 7:1 voltage step-down at resonance (with half-bridge)",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   -40.0,
+   -10.100000381469727,
+   178.0
+  ],
+  "bbox_min": [
+   -57.54999923706055,
+   -24.600000381469727,
+   162.0
+  ],
+  "bbox_max": [
+   -22.450000762939453,
+   4.399999618530273,
+   194.0
+  ],
+  "verts": 560,
+  "material": "Ferrite_Core"
+ },
+ {
+  "object": "C04_LLC_Transformer_T2",
+  "item": "C04",
+  "name": "LLC transformer T2 PQ35/28 (parallel pair)",
+  "part_no": "PQ35/28 ferrite (DMR95/N97), Np:Ns = 14:4, triple-insulated Litz primary, Cu-foil secondary",
+  "description": "Galvanic isolation (reinforced, 4 kV) & 7:1 voltage step-down at resonance (with half-bridge)",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   -1.9999995231628418,
+   -10.100000381469727,
+   178.0
+  ],
+  "bbox_min": [
+   -19.549999237060547,
+   -24.600000381469727,
+   162.0
+  ],
+  "bbox_max": [
+   15.549999237060547,
+   4.399999618530273,
+   194.0
+  ],
+  "verts": 560,
+  "material": "Ferrite_Core"
+ },
+ {
+  "object": "C05_Resonant_Inductor_Lr",
+  "item": "C05",
+  "name": "Resonant inductor Lr 10.5 µH",
+  "part_no": "PQ35 half-core, 6 turns Litz 175×0.1 mm",
+  "description": "Series resonant inductance; sets ZVS & gain curve",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   38.0,
+   -3.1000001430511475,
+   178.0
+  ],
+  "bbox_min": [
+   20.450000762939453,
+   -10.600000381469727,
+   162.0
+  ],
+  "bbox_max": [
+   55.54999923706055,
+   4.400000095367432,
+   194.0
+  ],
+  "verts": 560,
+  "material": "Ferrite_Core"
+ },
+ {
+  "object": "C06_Primary_MOSFET_Q1",
+  "item": "C06",
+  "name": "Primary half-bridge MOSFET Q1 600 V 18 mΩ",
+  "part_no": "Infineon IPW60R018CFD7 (CoolMOS CFD7, TO-247)",
+  "description": "LLC half-bridge switch, ZVS, fsw 45–250 kHz",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   28.0,
+   0.0
+  ],
+  "base": [
+   -45.0,
+   8.125,
+   122.5
+  ],
+  "bbox_min": [
+   -52.95000076293945,
+   5.600000381469727,
+   105.0
+  ],
+  "bbox_max": [
+   -37.04999923706055,
+   10.65000057220459,
+   140.0
+  ],
+  "verts": 120,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "C06_Primary_MOSFET_Q2",
+  "item": "C06",
+  "name": "Primary half-bridge MOSFET Q2 600 V 18 mΩ",
+  "part_no": "Infineon IPW60R018CFD7 (CoolMOS CFD7, TO-247)",
+  "description": "LLC half-bridge switch, ZVS, fsw 45–250 kHz",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   28.0,
+   0.0
+  ],
+  "base": [
+   -25.0,
+   8.125,
+   122.5
+  ],
+  "bbox_min": [
+   -32.95000076293945,
+   5.600000381469727,
+   105.0
+  ],
+  "bbox_max": [
+   -17.049999237060547,
+   10.65000057220459,
+   140.0
+  ],
+  "verts": 120,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "C07_SR_MOSFET_Array",
+  "item": "C07",
+  "name": "Synchronous rectifier MOSFETs ×24 (80 V, 3.7 mΩ)",
+  "part_no": "Infineon BSC037N08NS5 (OptiMOS 5, SuperSO8) ×24",
+  "description": "Full-bridge synchronous rectification of transformer secondaries (6 in parallel per leg)",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 24,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   28.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   5.5,
+   167.0
+  ],
+  "bbox_min": [
+   -44.0,
+   5.0,
+   155.0
+  ],
+  "bbox_max": [
+   44.0,
+   6.0,
+   179.0
+  ],
+  "verts": 1344,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "C08_SR_Copper_Spreader_1",
+  "item": "C08",
+  "name": "SR copper heat-spreader plate",
+  "part_no": "C110 copper 3.6 mm, Ni-plated",
+  "description": "Spreads SR MOSFET heat into heatsink through gap pad",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   18.0,
+   0.0
+  ],
+  "base": [
+   -26.0,
+   7.800000190734863,
+   167.0
+  ],
+  "bbox_min": [
+   -49.0,
+   6.0,
+   150.0
+  ],
+  "bbox_max": [
+   -3.0,
+   9.600000381469727,
+   184.0
+  ],
+  "verts": 56,
+  "material": "Copper"
+ },
+ {
+  "object": "C08_SR_Copper_Spreader_2",
+  "item": "C08",
+  "name": "SR copper heat-spreader plate",
+  "part_no": "C110 copper 3.6 mm, Ni-plated",
+  "description": "Spreads SR MOSFET heat into heatsink through gap pad",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   18.0,
+   0.0
+  ],
+  "base": [
+   26.0,
+   7.800000190734863,
+   167.0
+  ],
+  "bbox_min": [
+   3.0,
+   6.0,
+   150.0
+  ],
+  "bbox_max": [
+   49.0,
+   9.600000381469727,
+   184.0
+  ],
+  "verts": 56,
+  "material": "Copper"
+ },
+ {
+  "object": "C09_Output_Capacitor_Bank",
+  "item": "C09",
+  "name": "Output capacitor bank 8 × 680 µF / 63 V",
+  "part_no": "Low-ESR Al-electrolytic 680 µF 63 V Ø12.5×25 ×8 + 10 µF/100 V MLCC ×12",
+  "description": "Output ripple filtering, hold-up for SSR switching",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 8,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   -31.75,
+   -8.850000381469727,
+   218.0
+  ],
+  "bbox_min": [
+   -58.25,
+   -21.100000381469727,
+   204.75
+  ],
+  "bbox_max": [
+   -5.25,
+   3.3999996185302734,
+   231.25
+  ],
+  "verts": 896,
+  "material": "ECap_Sleeve_Blue"
+ },
+ {
+  "object": "C10_Output_Filter_Inductor",
+  "item": "C10",
+  "name": "Output π-filter inductor 1 µH 70 A",
+  "part_no": "Shielded power inductor 1 µH, 70 A sat",
+  "description": "Second-stage output filter (ripple < 1 % to battery)",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   9.0,
+   -3.5999999046325684,
+   213.0
+  ],
+  "bbox_min": [
+   -1.3000001907348633,
+   -10.600000381469727,
+   202.6999969482422
+  ],
+  "bbox_max": [
+   19.299999237060547,
+   3.40000057220459,
+   223.3000030517578
+  ],
+  "verts": 192,
+  "material": "Ferrite_Core"
+ },
+ {
+  "object": "C11_Output_Current_Shunt",
+  "item": "C11",
+  "name": "Output current shunt 100 µΩ + isolated amp",
+  "part_no": "Isabellenhütte BVR-class 100 µΩ + TI AMC3302",
+  "description": "Measures output current for CC loop & BMS reporting (6 mV @ 60 A)",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   20.0,
+   1.6500000953674316,
+   233.0
+  ],
+  "bbox_min": [
+   12.5,
+   -0.10000014305114746,
+   230.5
+  ],
+  "bbox_max": [
+   27.5,
+   3.4000000953674316,
+   235.5
+  ],
+  "verts": 112,
+  "material": "Copper"
+ },
+ {
+  "object": "C12_Output_SSR_MOSFETs",
+  "item": "C12",
+  "name": "Output solid-state disconnect (back-to-back MOSFETs)",
+  "part_no": "Infineon IPT015N10N5 (100 V, 1.5 mΩ, TOLL) ×4 + 2ED4820-EM smart high-side driver",
+  "description": "Opens output to Type 6 pins; reverse blocking; pre-match to battery voltage",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 4,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   38.5,
+   2.25,
+   217.6999969482422
+  ],
+  "bbox_min": [
+   27.0,
+   1.100000023841858,
+   196.29998779296875
+  ],
+  "bbox_max": [
+   50.0,
+   3.4000000953674316,
+   239.10000610351562
+  ],
+  "verts": 312,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "C13_Output_Fuse_F2",
+  "item": "C13",
+  "name": "Output fuse F2 80 A 125 VDC (bolt-down)",
+  "part_no": "Eaton Bussmann ELV-class EV fuse, 80 A, ≥125 VDC",
+  "description": "Protects Type 6 output path & cables",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   -6.0,
+   -2.0999999046325684,
+   238.0
+  ],
+  "bbox_min": [
+   -24.5,
+   -7.599999904632568,
+   233.5
+  ],
+  "bbox_max": [
+   12.5,
+   3.4000000953674316,
+   242.5
+  ],
+  "verts": 168,
+  "material": "Fuse_Ceramic"
+ },
+ {
+  "object": "C14_Output_Terminals",
+  "item": "C14",
+  "name": "Output stud terminals M5 (+ / −)",
+  "part_no": "Press-fit M5 studs, 100 A",
+  "description": "Ring-lug termination of 16 mm² output leads",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   -43.0,
+   -3.6000001430511475,
+   240.0
+  ],
+  "bbox_min": [
+   -55.0,
+   -10.600000381469727,
+   235.0
+  ],
+  "bbox_max": [
+   -31.0,
+   3.4000000953674316,
+   245.0
+  ],
+  "verts": 200,
+  "material": "Cable_Red"
+ },
+ {
+  "object": "C15_Power_Controller_and_Drivers",
+  "item": "C15",
+  "name": "Power controller MCU2 + gate drivers",
+  "part_no": "ST STM32G474RET6 (HRTIM) + Infineon 2EDS8265H (primary) + 2× 2EDF7275F (SR) + TI SN6505B iso-supply",
+  "description": "Closed-loop LLC control (CC/CV), SR timing, fast protections (OCP <2 µs)",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   28.25,
+   -0.09999990463256836,
+   149.6750030517578
+  ],
+  "bbox_min": [
+   3.5,
+   -3.5999999046325684,
+   140.85000610351562
+  ],
+  "bbox_max": [
+   53.0,
+   3.4000000953674316,
+   158.5
+  ],
+  "verts": 336,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "C16_LLC_Passives",
+  "item": "C16",
+  "name": "LLC board passives (R, C, TVS)",
+  "part_no": "SMD 0805/1206",
+  "description": "Snubbers, bootstrap, sense networks, TVS; active DC-link discharge Q9 (600 V DPAK) + U9 VOM1271 + Rdis 4×330 Ω 2512",
+  "subsystem": "Isolated LLC DC-DC Power Stage 3.3 kW",
+  "code": "C",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -35.0,
+   0.0
+  ],
+  "base": [
+   2.8357772827148438,
+   3.0,
+   174.62857055664062
+  ],
+  "bbox_min": [
+   -51.157005310058594,
+   2.5999999046325684,
+   103.93344116210938
+  ],
+  "bbox_max": [
+   56.82860565185547,
+   3.4000000953674316,
+   245.32374572753906
+  ],
+  "verts": 192,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "E01_CCU_PCB",
+  "item": "E01",
+  "name": "Charge Control Unit (CCU) PCB",
+  "part_no": "FR4 4-layer 1.6 mm, 116×92 mm, black",
+  "description": "Protocol bridge: CCS EV-side (PLC) ⇄ LEV EVSE-side (CAN); safety supervisor",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -120.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   -37.79999923706055,
+   154.0
+  ],
+  "bbox_min": [
+   -58.0,
+   -38.60000228881836,
+   108.0
+  ],
+  "bbox_max": [
+   58.0,
+   -36.999996185302734,
+   200.0
+  ],
+  "verts": 336,
+  "material": "PCB_FR4_Black"
+ },
+ {
+  "object": "E02_MCU1_STM32G474",
+  "item": "E02",
+  "name": "Main controller MCU1 (Cortex-M4F 170 MHz)",
+  "part_no": "ST STM32G474RET6 (LQFP64, 512 kB flash, 3× FDCAN)",
+  "description": "Runs CCS EV stack (SLAC, SDP, DIN 70121 / ISO 15118-2 EXI) + IS 17017-25 EVSE stack + safety state machine",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -120.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -18.0,
+   0.0
+  ],
+  "base": [
+   -18.0,
+   -39.29999923706055,
+   160.0
+  ],
+  "bbox_min": [
+   -24.200000762939453,
+   -40.0,
+   153.79998779296875
+  ],
+  "bbox_max": [
+   -11.799999237060547,
+   -38.599998474121094,
+   166.20001220703125
+  ],
+  "verts": 568,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "E03_PLC_Modem_QCA7005",
+  "item": "E03",
+  "name": "HomePlug Green PHY PLC modem",
+  "part_no": "Qualcomm QCA7005 (QFN68, SPI) + 25 MHz XTAL + 2 MB SPI flash",
+  "description": "Power-line communication with CCS charger over CP/PE (SLAC, IPv6/TCP/EXI)",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -120.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -18.0,
+   0.0
+  ],
+  "base": [
+   16.0,
+   -39.04999923706055,
+   168.0
+  ],
+  "bbox_min": [
+   12.0,
+   -39.5,
+   164.0
+  ],
+  "bbox_max": [
+   20.0,
+   -38.599998474121094,
+   172.0
+  ],
+  "verts": 56,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "E04_PLC_Coupling_Network",
+  "item": "E04",
+  "name": "PLC coupling network",
+  "part_no": "CL4532A-201 RF transformer, 1 nF + 150 Ω CP coupling, 1.8 µH/1.5 nF band filter, TVS",
+  "description": "Injects/receives 2–30 MHz OFDM on control pilot line",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -120.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -18.0,
+   0.0
+  ],
+  "base": [
+   31.25,
+   -40.19999694824219,
+   166.625
+  ],
+  "bbox_min": [
+   23.5,
+   -41.80000305175781,
+   156.0
+  ],
+  "bbox_max": [
+   39.0,
+   -38.60000228881836,
+   177.25
+  ],
+  "verts": 280,
+  "material": "Ferrite_Core"
+ },
+ {
+  "object": "E05_CP_PP_Interface_EV_Side",
+  "item": "E05",
+  "name": "CCS-side CP/PP interface (EV emulation)",
+  "part_no": "Diode + 2.74 kΩ (state B) + 1.3 kΩ/2N7002 S2 (state C); PP 330 Ω pull-up to 5 V",
+  "description": "Presents vehicle states B/C to the charger, measures PWM duty & PP resistance",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -120.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -18.0,
+   0.0
+  ],
+  "base": [
+   6.349999904632568,
+   -39.44999694824219,
+   130.0
+  ],
+  "bbox_min": [
+   -5.299999713897705,
+   -40.30000305175781,
+   123.19999694824219
+  ],
+  "bbox_max": [
+   18.0,
+   -38.60000228881836,
+   136.8000030517578
+  ],
+  "verts": 336,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "E06_CAN_Iso_ISO1042",
+  "item": "E06",
+  "name": "Isolated CAN-FD transceiver (LEV side)",
+  "part_no": "TI ISO1042BQDWVRQ1 (SOIC-8 wide, 5 kV)",
+  "description": "CAN to Ola BMS via Type 6 CAN-H/CAN-L; galvanically isolated",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -120.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -18.0,
+   0.0
+  ],
+  "base": [
+   40.0,
+   -39.79999923706055,
+   184.0
+  ],
+  "bbox_min": [
+   35.05000305175781,
+   -41.0,
+   179.04998779296875
+  ],
+  "bbox_max": [
+   44.94999694824219,
+   -38.599998474121094,
+   188.95001220703125
+  ],
+  "verts": 184,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "E07_Lock_and_Contactor_Drivers",
+  "item": "E07",
+  "name": "Actuator & contactor drivers",
+  "part_no": "TI DRV8874-Q1 H-bridge (inlet lock) + onsemi NCV8402 ×3 (K1/K2/K3) + VNQ7050 (solenoid/fans)",
+  "description": "Drives inlet lock motor, contactor coils, head lock solenoid, fans",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -120.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -18.0,
+   0.0
+  ],
+  "base": [
+   -37.0,
+   -39.5,
+   133.125
+  ],
+  "bbox_min": [
+   -49.25,
+   -40.400001525878906,
+   122.75
+  ],
+  "bbox_max": [
+   -24.75,
+   -38.599998474121094,
+   143.5
+  ],
+  "verts": 224,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "E08_Aux_Power_Supply",
+  "item": "E08",
+  "name": "Auxiliary power supply",
+  "part_no": "TI LM5157 boost 7.2→12 V, LMR38020 buck →5 V, TLV757P LDO 3.3 V, LM5164 (60 V→12 V from output bus), BQ25887 2S charger",
+  "description": "12 V for contactors/fans/CP; 5 V/3.3 V logic; recharges aux battery while charging",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -120.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -18.0,
+   0.0
+  ],
+  "base": [
+   36.75,
+   -40.849998474121094,
+   132.5
+  ],
+  "bbox_min": [
+   24.5,
+   -43.099998474121094,
+   120.5
+  ],
+  "bbox_max": [
+   49.0,
+   -38.599998474121094,
+   144.5
+  ],
+  "verts": 336,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "E09_CCU_Connectors",
+  "item": "E09",
+  "name": "CCU connectors (J1–J6)",
+  "part_no": "Molex Micro-Fit 3.0 / JST GH",
+  "description": "J1 inlet signals, J2 Type 6 head harness, J3 LLC link, J4 HMI, J5 aux battery, J6 fans",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -120.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -18.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   -42.099998474121094,
+   156.0
+  ],
+  "bbox_min": [
+   -57.0,
+   -45.599998474121094,
+   112.0
+  ],
+  "bbox_max": [
+   57.0,
+   -38.599998474121094,
+   200.0
+  ],
+  "verts": 336,
+  "material": "Relay_Case_White"
+ },
+ {
+  "object": "E10_CCU_Passives",
+  "item": "E10",
+  "name": "CCU passives",
+  "part_no": "SMD 0603/0805",
+  "description": "Decoupling, filters, dividers",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -120.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -18.0,
+   0.0
+  ],
+  "base": [
+   0.5295867919921875,
+   -38.900001525878906,
+   152.36663818359375
+  ],
+  "bbox_min": [
+   -53.76258087158203,
+   -39.20000076293945,
+   112.0018539428711
+  ],
+  "bbox_max": [
+   54.82177734375,
+   -38.60000228881836,
+   192.7313232421875
+  ],
+  "verts": 1184,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "E11_HMI_PCB",
+  "item": "E11",
+  "name": "HMI PCB",
+  "part_no": "FR4 2-layer 1.0 mm",
+  "description": "Display, start/stop button, buzzer",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -175.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   -47.79999923706055,
+   205.0
+  ],
+  "bbox_min": [
+   -28.0,
+   -48.60000228881836,
+   165.0
+  ],
+  "bbox_max": [
+   28.0,
+   -46.999996185302734,
+   245.0
+  ],
+  "verts": 144,
+  "material": "PCB_FR4_Black"
+ },
+ {
+  "object": "E12_OLED_Module",
+  "item": "E12",
+  "name": "OLED display 1.3\" 128×64",
+  "part_no": "SH1106/SSD1306 128×64 OLED, I²C",
+  "description": "Shows kW, V, A, SOC, status & fault codes",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -175.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -15.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   -49.29999923706055,
+   232.0
+  ],
+  "bbox_min": [
+   -15.0,
+   -50.0,
+   221.0
+  ],
+  "bbox_max": [
+   15.0,
+   -48.599998474121094,
+   243.0
+  ],
+  "verts": 56,
+  "material": "OLED_Glass"
+ },
+ {
+  "object": "E12b_OLED_Active_Area",
+  "item": "E12",
+  "name": "OLED display 1.3\" 128×64 (active area)",
+  "part_no": "SH1106/SSD1306 128×64 OLED",
+  "description": "Display active area",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -175.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -15.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   -50.099998474121094,
+   232.0
+  ],
+  "bbox_min": [
+   -13.0,
+   -50.19999694824219,
+   225.5
+  ],
+  "bbox_max": [
+   13.0,
+   -50.0,
+   238.5
+  ],
+  "verts": 8,
+  "material": "OLED_Display_UI"
+ },
+ {
+  "object": "E13_HMI_Switch_Buzzer",
+  "item": "E13",
+  "name": "Tactile switch + buzzer + LED",
+  "part_no": "12×12 mm sealed tact switch, 5 mm magnetic buzzer",
+  "description": "Start / stop / emergency stop request; audible alerts",
+  "subsystem": "Charge Control Unit & HMI electronics",
+  "code": "E",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -175.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -20.0,
+   0.0
+  ],
+  "base": [
+   -1.5,
+   -50.599998474121094,
+   186.0
+  ],
+  "bbox_min": [
+   -20.5,
+   -52.599998474121094,
+   180.0
+  ],
+  "bbox_max": [
+   17.5,
+   -48.599998474121094,
+   192.0
+  ],
+  "verts": 120,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "F01_Front_Housing",
+  "item": "F01",
+  "name": "Front housing half",
+  "part_no": "PC/ABS UL94 5VA, 3 mm wall, textured; IP54 with gasket",
+  "description": "Front shell with display window and start/stop button aperture",
+  "subsystem": "Housing & HMI",
+  "code": "F",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -260.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   -30.0,
+   194.5
+  ],
+  "bbox_min": [
+   -79.0,
+   -60.0,
+   44.0
+  ],
+  "bbox_max": [
+   79.0,
+   0.0,
+   345.0
+  ],
+  "verts": 1656,
+  "material": "Housing_PC-ABS_Graphite"
+ },
+ {
+  "object": "F02_Rear_Housing",
+  "item": "F02",
+  "name": "Rear housing half",
+  "part_no": "PC/ABS UL94 5VA, 3 mm wall",
+  "description": "Rear shell with intake louvres (bottom) and exhaust grille (shoulder), USB-C port",
+  "subsystem": "Housing & HMI",
+  "code": "F",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   260.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   30.0,
+   194.5
+  ],
+  "bbox_min": [
+   -79.0,
+   0.0,
+   44.0
+  ],
+  "bbox_max": [
+   79.0,
+   60.0,
+   345.0
+  ],
+  "verts": 2642,
+  "material": "Housing_PC-ABS_Graphite"
+ },
+ {
+  "object": "F03_Display_Window",
+  "item": "F03",
+  "name": "Display window",
+  "part_no": "PC 1.5 mm, hard-coated, smoked; adhesive gasket",
+  "description": "Protects OLED; IP54",
+  "subsystem": "Housing & HMI",
+  "code": "F",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -260.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -20.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   -59.0,
+   232.0
+  ],
+  "bbox_min": [
+   -15.5,
+   -59.79999923706055,
+   220.5
+  ],
+  "bbox_max": [
+   15.5,
+   -58.20000076293945,
+   243.5
+  ],
+  "verts": 56,
+  "material": "PC_Window_Smoke"
+ },
+ {
+  "object": "F04_Start_Stop_Button",
+  "item": "F04",
+  "name": "START/STOP button cap",
+  "part_no": "Silicone over-moulded cap, orange",
+  "description": "Start session / stop charging (long press = emergency stop)",
+  "subsystem": "Housing & HMI",
+  "code": "F",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -260.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -30.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   -59.0,
+   186.0
+  ],
+  "bbox_min": [
+   -8.5,
+   -63.5,
+   177.5
+  ],
+  "bbox_max": [
+   8.5,
+   -54.5,
+   194.5
+  ],
+  "verts": 128,
+  "material": "Accent_Orange"
+ },
+ {
+  "object": "F07_HMI_Bezel",
+  "item": "F07",
+  "name": "HMI bezel (IML gloss black)",
+  "part_no": "PC in-mould-label 1.2 mm, adhesive-bonded",
+  "description": "Frames display & START/STOP button; carries status icons",
+  "subsystem": "Housing & HMI",
+  "code": "F",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -260.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   -40.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   -60.29999923706055,
+   207.0
+  ],
+  "bbox_min": [
+   -27.0,
+   -60.900001525878906,
+   165.0
+  ],
+  "bbox_max": [
+   27.0,
+   -59.69999694824219,
+   249.0
+  ],
+  "verts": 448,
+  "material": "Bezel_Gloss_Black"
+ },
+ {
+  "object": "F05_Front_Legend",
+  "item": "F05",
+  "name": "Front legend",
+  "part_no": "Pad print / laser marking",
+  "description": "Product legend",
+  "subsystem": "Housing & HMI",
+  "code": "F",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -260.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.00930023193359375,
+   -60.29999923706055,
+   150.2541961669922
+  ],
+  "bbox_min": [
+   -22.64240074157715,
+   -60.54999923706055,
+   148.08419799804688
+  ],
+  "bbox_max": [
+   22.661001205444336,
+   -60.04999923706055,
+   152.4241943359375
+  ],
+  "verts": 2364,
+  "material": "Label_White"
+ },
+ {
+  "object": "F06_Front_Legend2",
+  "item": "F06",
+  "name": "Rating legend",
+  "part_no": "Pad print",
+  "description": "Ratings marking",
+  "subsystem": "Housing & HMI",
+  "code": "F",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   -260.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.11520004272460938,
+   -60.29999923706055,
+   138.14759826660156
+  ],
+  "bbox_min": [
+   -23.093997955322266,
+   -60.5,
+   136.88760375976562
+  ],
+  "bbox_max": [
+   23.324398040771484,
+   -60.099998474121094,
+   139.4075927734375
+  ],
+  "verts": 5340,
+  "material": "Label_White"
+ },
+ {
+  "object": "I05_Housing_Screws",
+  "item": "I05",
+  "name": "Housing screws M3×14 Torx (×6)",
+  "part_no": "A2 stainless, Torx T10, thread-forming for plastic",
+  "description": "Joins rear and front housing halves",
+  "subsystem": "Wiring Harness & Fasteners",
+  "code": "I",
+  "qty": 6,
+  "ex1": [
+   0.0,
+   300.0,
+   0.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   44.286293029785156,
+   155.0
+  ],
+  "bbox_min": [
+   -68.80000305175781,
+   36.48630142211914,
+   67.19999694824219
+  ],
+  "bbox_max": [
+   68.80000305175781,
+   52.086299896240234,
+   242.8000030517578
+  ],
+  "verts": 384,
+  "material": "Steel_Zinc"
+ },
+ {
+  "object": "G01_Grip_Sleeve_TPE",
+  "item": "G01",
+  "name": "Grip sleeve (over-moulded TPE)",
+  "part_no": "TPE 70 ShA over-mould, 16 ribs",
+  "description": "Ergonomic, insulating handle; drop protection",
+  "subsystem": "Handle, Aux Battery & Status Ring",
+  "code": "G",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   175.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   0.0,
+   317.0
+  ],
+  "bbox_min": [
+   -40.599998474121094,
+   -40.599998474121094,
+   296.0
+  ],
+  "bbox_max": [
+   40.599998474121094,
+   40.599998474121094,
+   338.0
+  ],
+  "verts": 1024,
+  "material": "TPE_Grip_Black"
+ },
+ {
+  "object": "G02_Status_Light_Ring",
+  "item": "G02",
+  "name": "Status light-pipe ring",
+  "part_no": "PMMA light pipe, frosted",
+  "description": "RGB status: blue=ready, cyan pulse=charging, green=done, red=fault",
+  "subsystem": "Handle, Aux Battery & Status Ring",
+  "code": "G",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   228.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   0.0,
+   346.75
+  ],
+  "bbox_min": [
+   -36.0,
+   -36.0,
+   345.04998779296875
+  ],
+  "bbox_max": [
+   36.0,
+   36.0,
+   348.45001220703125
+  ],
+  "verts": 768,
+  "material": "LightPipe_Emissive_Cyan"
+ },
+ {
+  "object": "G03_LED_Ring_PCB",
+  "item": "G03",
+  "name": "RGB LED ring PCB (8 × WS2812B-2020)",
+  "part_no": "FR4 1.0 mm, 8 × addressable RGB LED",
+  "description": "Illuminates status light ring",
+  "subsystem": "Handle, Aux Battery & Status Ring",
+  "code": "G",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   215.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   0.0,
+   0.0,
+   339.8500061035156
+  ],
+  "bbox_min": [
+   -31.0,
+   -31.0,
+   338.5
+  ],
+  "bbox_max": [
+   31.0,
+   31.0,
+   341.20001220703125
+  ],
+  "verts": 576,
+  "material": "PCB_FR4_Black"
+ },
+ {
+  "object": "G04_Aux_Battery_Cells",
+  "item": "G04",
+  "name": "Aux battery 2S1P Li-ion 7.2 V 5 Ah (36 Wh)",
+  "part_no": "Samsung INR21700-50E ×2",
+  "description": "Powers CCU, PLC modem, contactor coils and locks BEFORE DC power exists (CCS handshake)",
+  "subsystem": "Handle, Aux Battery & Status Ring",
+  "code": "G",
+  "qty": 2,
+  "ex1": [
+   110.0,
+   0.0,
+   20.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   12.0,
+   0.0,
+   303.5
+  ],
+  "bbox_min": [
+   1.5,
+   -22.0,
+   267.8999938964844
+  ],
+  "bbox_max": [
+   22.5,
+   22.0,
+   339.1000061035156
+  ],
+  "verts": 416,
+  "material": "Cell_Wrap_Teal"
+ },
+ {
+  "object": "G05_Battery_Holder_Strips",
+  "item": "G05",
+  "name": "Battery holder + nickel strips",
+  "part_no": "PC holder, Ni strip 0.15 mm, fish-paper insulators",
+  "description": "Holds cells; series connection",
+  "subsystem": "Handle, Aux Battery & Status Ring",
+  "code": "G",
+  "qty": 1,
+  "ex1": [
+   110.0,
+   0.0,
+   20.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   12.0,
+   0.0,
+   303.29998779296875
+  ],
+  "bbox_min": [
+   0.19999980926513672,
+   -23.299999237060547,
+   266.5
+  ],
+  "bbox_max": [
+   23.799999237060547,
+   23.299999237060547,
+   340.1000061035156
+  ],
+  "verts": 336,
+  "material": "Insulator_Grey"
+ },
+ {
+  "object": "G06_Battery_Protection_PCB",
+  "item": "G06",
+  "name": "2S protection & fuel-gauge PCB",
+  "part_no": "ABLIC S-8252 2-cell protector + dual MOSFET + 3 A PTC",
+  "description": "Over-charge/discharge/current protection of aux pack",
+  "subsystem": "Handle, Aux Battery & Status Ring",
+  "code": "G",
+  "qty": 1,
+  "ex1": [
+   110.0,
+   0.0,
+   20.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   -18.0
+  ],
+  "base": [
+   12.0,
+   0.0,
+   263.75
+  ],
+  "bbox_min": [
+   -3.0,
+   -7.0,
+   262.5
+  ],
+  "bbox_max": [
+   27.0,
+   7.0,
+   265.0
+  ],
+  "verts": 160,
+  "material": "PCB_FR4_Green"
+ },
+ {
+  "object": "G07_USB_C_Charge_Port",
+  "item": "G07",
+  "name": "USB-C service/charge port board",
+  "part_no": "USB-C 16-pin receptacle IP67 + 5.1 kΩ CC + TVS",
+  "description": "Recharges aux battery (5 V) & firmware update (USB DFU)",
+  "subsystem": "Handle, Aux Battery & Status Ring",
+  "code": "G",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   140.0,
+   30.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   20.0,
+   40.65432357788086,
+   271.29998779296875
+  ],
+  "bbox_min": [
+   9.0,
+   34.706966400146484,
+   264.1661682128906
+  ],
+  "bbox_max": [
+   31.0,
+   46.60163497924805,
+   278.4338073730469
+  ],
+  "verts": 64,
+  "material": "PCB_FR4_Green"
+ },
+ {
+  "object": "G08_USB_Port_Plug",
+  "item": "G08",
+  "name": "USB-C port plug",
+  "part_no": "Silicone, tethered",
+  "description": "Keeps port IP54 when closed",
+  "subsystem": "Handle, Aux Battery & Status Ring",
+  "code": "G",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   300.0,
+   30.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   20.0,
+   48.400001525878906,
+   276.6000061035156
+  ],
+  "bbox_min": [
+   14.0,
+   45.7751579284668,
+   273.31549072265625
+  ],
+  "bbox_max": [
+   26.0,
+   51.024845123291016,
+   279.884521484375
+  ],
+  "verts": 56,
+  "material": "Silicone_Seal"
+ },
+ {
+  "object": "H01_Head_Housing",
+  "item": "H01",
+  "name": "Connector head housing & shroud",
+  "part_no": "PA66-GF30 UL94 V-0",
+  "description": "Type 6 (IS 17017-2-6) vehicle-connector shroud; keyed egg profile",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   95.0
+  ],
+  "base": [
+   0.0,
+   0.0,
+   384.75
+  ],
+  "bbox_min": [
+   -34.20000076293945,
+   -34.20000076293945,
+   348.5
+  ],
+  "bbox_max": [
+   34.20000076293945,
+   34.20000076293945,
+   421.0
+  ],
+  "verts": 1376,
+  "material": "Housing_PC-ABS_Graphite"
+ },
+ {
+  "object": "H02_Pin_Carrier_Insert",
+  "item": "H02",
+  "name": "Pin carrier insert with touch-guard sleeves",
+  "part_no": "PBT-GF30 UL94 V-0",
+  "description": "Holds 7 contacts; sleeves give IPXXB finger-safety",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -0.5,
+   0.0,
+   395.5
+  ],
+  "bbox_min": [
+   -23.200000762939453,
+   -20.700000762939453,
+   378.0
+  ],
+  "bbox_max": [
+   22.200000762939453,
+   20.700000762939453,
+   413.0
+  ],
+  "verts": 1952,
+  "material": "Insulator_Grey"
+ },
+ {
+  "object": "H03_Pin_DCpos",
+  "item": "H03",
+  "name": "DC+ power pin Ø5 mm, 100 A",
+  "part_no": "CuZn / CuSn6 Ag-plated, staggered mating length",
+  "description": "DC+ power pin Ø5 mm, 100 A",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   -45.0
+  ],
+  "base": [
+   -9.0,
+   10.0,
+   386.5
+  ],
+  "bbox_min": [
+   -13.25,
+   5.75,
+   363.0
+  ],
+  "bbox_max": [
+   -4.75,
+   14.25,
+   410.0
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "H03_Pin_DC_",
+  "item": "H03",
+  "name": "DC− power pin Ø5 mm, 100 A",
+  "part_no": "CuZn / CuSn6 Ag-plated, staggered mating length",
+  "description": "DC− power pin Ø5 mm, 100 A",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   -45.0
+  ],
+  "base": [
+   -9.0,
+   -10.0,
+   386.5
+  ],
+  "bbox_min": [
+   -13.25,
+   -14.25,
+   363.0
+  ],
+  "bbox_max": [
+   -4.75,
+   -5.75,
+   410.0
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "H03_Pin_PE",
+  "item": "H04",
+  "name": "Protective earth pin Ø2 mm (longest: first-make/last-break)",
+  "part_no": "CuZn / CuSn6 Ag-plated, staggered mating length",
+  "description": "Protective earth pin Ø2 mm (longest: first-make/last-break)",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   -45.0
+  ],
+  "base": [
+   0.0,
+   0.0,
+   387.5
+  ],
+  "bbox_min": [
+   -1.7000000476837158,
+   -1.7000000476837158,
+   363.0
+  ],
+  "bbox_max": [
+   1.7000000476837158,
+   1.7000000476837158,
+   412.0
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "H03_Pin_PP",
+  "item": "H04",
+  "name": "Proximity pilot pin Ø2 mm",
+  "part_no": "CuZn / CuSn6 Ag-plated, staggered mating length",
+  "description": "Proximity pilot pin Ø2 mm",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   -45.0
+  ],
+  "base": [
+   -15.5,
+   0.0,
+   385.5
+  ],
+  "bbox_min": [
+   -17.200000762939453,
+   -1.7000000476837158,
+   363.0
+  ],
+  "bbox_max": [
+   -13.800000190734863,
+   1.7000000476837158,
+   408.0
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "H03_Pin_CP",
+  "item": "H04",
+  "name": "Control pilot pin Ø2 mm (shortest: last-make/first-break)",
+  "part_no": "CuZn / CuSn6 Ag-plated, staggered mating length",
+  "description": "Control pilot pin Ø2 mm (shortest: last-make/first-break)",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   -45.0
+  ],
+  "base": [
+   13.800000190734863,
+   0.0,
+   384.25
+  ],
+  "bbox_min": [
+   12.100000381469727,
+   -1.7000000476837158,
+   363.0
+  ],
+  "bbox_max": [
+   15.5,
+   1.7000000476837158,
+   405.5
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "H03_Pin_CAN_H",
+  "item": "H04",
+  "name": "CAN-High pin Ø2 mm",
+  "part_no": "CuZn / CuSn6 Ag-plated, staggered mating length",
+  "description": "CAN-High pin Ø2 mm",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   -45.0
+  ],
+  "base": [
+   6.400000095367432,
+   9.199999809265137,
+   385.5
+  ],
+  "bbox_min": [
+   4.699999809265137,
+   7.5,
+   363.0
+  ],
+  "bbox_max": [
+   8.100000381469727,
+   10.899999618530273,
+   408.0
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "H03_Pin_CAN_L",
+  "item": "H04",
+  "name": "CAN-Low pin Ø2 mm",
+  "part_no": "CuZn / CuSn6 Ag-plated, staggered mating length",
+  "description": "CAN-Low pin Ø2 mm",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   -45.0
+  ],
+  "base": [
+   6.400000095367432,
+   -9.199999809265137,
+   385.5
+  ],
+  "bbox_min": [
+   4.699999809265137,
+   -10.899999618530273,
+   363.0
+  ],
+  "bbox_max": [
+   8.100000381469727,
+   -7.5,
+   408.0
+  ],
+  "verts": 192,
+  "material": "Contact_Silver"
+ },
+ {
+  "object": "H05_DC_Pin_NTCs",
+  "item": "H05",
+  "name": "NTC 10 kΩ sensors on DC pins (×2)",
+  "part_no": "NTC 10 kΩ B3435, epoxy bead, clipped to crimp barrel",
+  "description": "Type 6 contact temperature monitoring (derate/stop)",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 2,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   -40.0,
+   0.0,
+   -20.0
+  ],
+  "base": [
+   -15.0,
+   0.0,
+   361.375
+  ],
+  "bbox_min": [
+   -16.600000381469727,
+   -11.600000381469727,
+   353.0
+  ],
+  "bbox_max": [
+   -13.399999618530273,
+   11.600000381469727,
+   369.75
+  ],
+  "verts": 80,
+  "material": "IC_Mold_Black"
+ },
+ {
+  "object": "H06_Latch_Lever",
+  "item": "H06",
+  "name": "Latch lever with hook (see-saw)",
+  "part_no": "Stainless 1.4310 / zinc die-cast, black",
+  "description": "Hooks the vehicle-inlet latch notch; pressed at rear to release",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   45.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   31.245893478393555,
+   0.0,
+   393.50408935546875
+  ],
+  "bbox_min": [
+   22.352731704711914,
+   -8.0,
+   356.88385009765625
+  ],
+  "bbox_max": [
+   40.139068603515625,
+   8.0,
+   430.1243591308594
+  ],
+  "verts": 128,
+  "material": "Steel_Zinc"
+ },
+ {
+  "object": "H07_Pivot_Pin_and_Bracket",
+  "item": "H07",
+  "name": "Pivot pin Ø3 + bracket ears",
+  "part_no": "Stainless dowel Ø3×22 + PA66 ears",
+  "description": "Latch lever pivot",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   30.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   33.94999694824219,
+   0.0,
+   378.0
+  ],
+  "bbox_min": [
+   30.10000228881836,
+   -11.0,
+   373.0
+  ],
+  "bbox_max": [
+   37.80000305175781,
+   11.0,
+   383.0
+  ],
+  "verts": 144,
+  "material": "Steel_Zinc"
+ },
+ {
+  "object": "H08_Latch_Spring",
+  "item": "H08",
+  "name": "Latch return spring",
+  "part_no": "Spring steel compression spring Ø5.2",
+  "description": "Keeps hook closed",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   55.0,
+   0.0,
+   -10.0
+  ],
+  "base": [
+   36.599998474121094,
+   0.0,
+   355.79998779296875
+  ],
+  "bbox_min": [
+   35.03627014160156,
+   -2.819999933242798,
+   352.97998046875
+  ],
+  "bbox_max": [
+   38.16373062133789,
+   2.819999933242798,
+   358.6199951171875
+  ],
+  "verts": 672,
+  "material": "Steel_Zinc"
+ },
+ {
+  "object": "H09_Release_Button",
+  "item": "H09",
+  "name": "Latch release button",
+  "part_no": "TPE over-mould, orange",
+  "description": "Thumb press to unlatch (blocked by solenoid during charge)",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   80.0,
+   0.0,
+   -10.0
+  ],
+  "base": [
+   42.0,
+   0.0,
+   361.0
+  ],
+  "bbox_min": [
+   39.0,
+   -6.5,
+   353.0
+  ],
+  "bbox_max": [
+   45.0,
+   6.5,
+   369.0
+  ],
+  "verts": 56,
+  "material": "Accent_Orange"
+ },
+ {
+  "object": "H10_Lock_Solenoid",
+  "item": "H10",
+  "name": "Electromechanical lock solenoid 12 V",
+  "part_no": "12 V push-pull solenoid, 2 W, with position feedback",
+  "description": "Blocks latch lever while DC is live (IS 17017 / IEC 62196-6 electromechanical lock)",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   -55.0,
+   -20.0
+  ],
+  "base": [
+   22.5,
+   0.0,
+   359.0
+  ],
+  "bbox_min": [
+   15.5,
+   -5.5,
+   350.0
+  ],
+  "bbox_max": [
+   29.5,
+   5.5,
+   368.0
+  ],
+  "verts": 104,
+  "material": "Steel_Zinc"
+ },
+ {
+  "object": "H11_Solenoid_Plunger",
+  "item": "H11",
+  "name": "Solenoid lock plunger",
+  "part_no": "Stainless Ø2.4",
+  "description": "Extends under lever rear end to lock",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   -55.0,
+   -20.0
+  ],
+  "base": [
+   32.599998474121094,
+   0.0,
+   362.0
+  ],
+  "bbox_min": [
+   29.499998092651367,
+   -1.2000000476837158,
+   360.79998779296875
+  ],
+  "bbox_max": [
+   35.69999694824219,
+   1.2000000476837158,
+   363.20001220703125
+  ],
+  "verts": 24,
+  "material": "Steel_Zinc"
+ },
+ {
+  "object": "H12_Latch_Microswitch_S3",
+  "item": "H12",
+  "name": "Latch position microswitch S3",
+  "part_no": "Subminiature sealed switch (D2HW class)",
+  "description": "Detects latch closed/pressed → PP circuit & CCU (stop before unlatch)",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   -50.0,
+   0.0
+  ],
+  "base": [
+   19.51367950439453,
+   -12.0,
+   372.0
+  ],
+  "bbox_min": [
+   15.750020980834961,
+   -18.399999618530273,
+   369.1000061035156
+  ],
+  "bbox_max": [
+   23.27737808227539,
+   -5.599999904632568,
+   374.8999938964844
+  ],
+  "verts": 64,
+  "material": "Relay_Case_Black"
+ },
+ {
+  "object": "H13_Face_Seal",
+  "item": "H13",
+  "name": "Face seal",
+  "part_no": "Silicone 40 ShA",
+  "description": "Seals connector to vehicle inlet (IP54 mated)",
+  "subsystem": "Type 6 / LEVDC Connector Head",
+  "code": "H",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   55.0
+  ],
+  "base": [
+   -0.5,
+   0.0,
+   399.0249938964844
+  ],
+  "bbox_min": [
+   -23.299999237060547,
+   -20.799999237060547,
+   398.04998779296875
+  ],
+  "bbox_max": [
+   22.299999237060547,
+   20.799999237060547,
+   400.0
+  ],
+  "verts": 768,
+  "material": "Silicone_Seal"
+ },
+ {
+  "object": "I06_Head_Screws",
+  "item": "I06",
+  "name": "Head screws M2.5×10 (×2)",
+  "part_no": "A2 stainless Torx",
+  "description": "Fix head housing to neck core",
+  "subsystem": "Wiring Harness & Fasteners",
+  "code": "I",
+  "qty": 2,
+  "ex1": [
+   0.0,
+   0.0,
+   310.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   95.0
+  ],
+  "base": [
+   0.0,
+   0.0,
+   360.0
+  ],
+  "bbox_min": [
+   -2.4000000953674316,
+   -36.0,
+   357.6000061035156
+  ],
+  "bbox_max": [
+   2.4000000953674316,
+   36.0,
+   362.3999938964844
+  ],
+  "verts": 64,
+  "material": "Steel_Zinc"
+ },
+ {
+  "object": "I01_HV_Input_Lead_DCpos",
+  "item": "I01",
+  "name": "HV input leads 6 mm² (DC+ / DC−)",
+  "part_no": "Silicone HV cable 6 mm², 1000 V, orange",
+  "description": "Inlet DC pins → fuse / contactors",
+  "subsystem": "Wiring Harness & Fasteners",
+  "code": "I",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -120.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -34.12668991088867,
+   -3.987445831298828,
+   75.31521606445312
+  ],
+  "bbox_min": [
+   -43.14910888671875,
+   -23.856637954711914,
+   61.80200958251953
+  ],
+  "bbox_max": [
+   -25.10429573059082,
+   15.881837844848633,
+   88.82839965820312
+  ],
+  "verts": 390,
+  "material": "HV_Cable_Orange"
+ },
+ {
+  "object": "I01_HV_Input_Lead_DCneg",
+  "item": "I01",
+  "name": "HV input leads 6 mm² (DC+ / DC−)",
+  "part_no": "Silicone HV cable 6 mm², 1000 V, orange",
+  "description": "Inlet DC pins → fuse / contactors",
+  "subsystem": "Wiring Harness & Fasteners",
+  "code": "I",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -120.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -8.325124740600586,
+   -18.85433578491211,
+   72.8671875
+  ],
+  "bbox_min": [
+   -31.058181762695312,
+   -27.121692657470703,
+   62.567291259765625
+  ],
+  "bbox_max": [
+   14.407981872558594,
+   -10.586906433105469,
+   83.16712188720703
+  ],
+  "verts": 390,
+  "material": "HV_Cable_Orange"
+ },
+ {
+  "object": "I02_DC_Link_Busbars",
+  "item": "I02",
+  "name": "DC-link busbars",
+  "part_no": "Cu 4×1.5 mm, Kapton-wrapped",
+  "description": "HV junction → LLC DC-link",
+  "subsystem": "Wiring Harness & Fasteners",
+  "code": "I",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -30.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -53.0,
+   0.625,
+   91.375
+  ],
+  "bbox_min": [
+   -58.0,
+   -2.5,
+   74.75
+  ],
+  "bbox_max": [
+   -48.0,
+   3.75,
+   108.0
+  ],
+  "verts": 32,
+  "material": "Copper"
+ },
+ {
+  "object": "I03_Output_Lead_DCpos",
+  "item": "I03",
+  "name": "Output leads 16 mm² (DC+ red / DC− black)",
+  "part_no": "Silicone 16 mm² fine-strand, 150 °C",
+  "description": "LLC output → Type 6 DC pins (60 A)",
+  "subsystem": "Wiring Harness & Fasteners",
+  "code": "I",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   120.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -29.276987075805664,
+   -1.6525440216064453,
+   300.6927490234375
+  ],
+  "bbox_min": [
+   -54.29811096191406,
+   -20.1651668548584,
+   237.3854522705078
+  ],
+  "bbox_max": [
+   -4.255893707275391,
+   16.860166549682617,
+   363.99993896484375
+  ],
+  "verts": 750,
+  "material": "Cable_Red"
+ },
+ {
+  "object": "I03_Output_Lead_DCneg",
+  "item": "I03",
+  "name": "Output leads 16 mm² (DC+ red / DC− black)",
+  "part_no": "Silicone 16 mm² fine-strand, 150 °C",
+  "description": "LLC output → Type 6 DC pins (60 A)",
+  "subsystem": "Wiring Harness & Fasteners",
+  "code": "I",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   120.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -22.368791580200195,
+   -11.547073364257812,
+   300.7611389160156
+  ],
+  "bbox_min": [
+   -40.46266174316406,
+   -20.936878204345703,
+   237.5222625732422
+  ],
+  "bbox_max": [
+   -4.274936676025391,
+   -2.157322883605957,
+   363.9999694824219
+  ],
+  "verts": 750,
+  "material": "Cable_Black"
+ },
+ {
+  "object": "I04_Signal_Harness_Head",
+  "item": "I04",
+  "name": "Signal harnesses (head 10-core, inlet 6-core, battery, fans)",
+  "part_no": "Shielded 10 × 0.35 mm² (CAN twisted pair) + PVC-free sheath",
+  "description": "CCU J2 → head: CP, PP, CAN-H/L, PE, NTC ×2, solenoid ×2, S3",
+  "subsystem": "Wiring Harness & Fasteners",
+  "code": "I",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   120.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   -0.2798006534576416,
+   -19.9482479095459,
+   284.5897216796875
+  ],
+  "bbox_min": [
+   -8.556493759155273,
+   -44.277435302734375,
+   199.84812927246094
+  ],
+  "bbox_max": [
+   7.996893405914307,
+   4.381034851074219,
+   369.33123779296875
+  ],
+  "verts": 750,
+  "material": "Cable_Grey"
+ },
+ {
+  "object": "I04_Signal_Harness_Inlet",
+  "item": "I04",
+  "name": "Signal harnesses (head 10-core, inlet 6-core, battery, fans)",
+  "part_no": "Shielded 6 × 0.5 mm²",
+  "description": "Inlet connector → CCU J1",
+  "subsystem": "Wiring Harness & Fasteners",
+  "code": "I",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   -60.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   3.3431873321533203,
+   -11.177443504333496,
+   114.03245544433594
+  ],
+  "bbox_min": [
+   -55.74091339111328,
+   -53.41227340698242,
+   75.56452941894531
+  ],
+  "bbox_max": [
+   62.42731475830078,
+   31.057476043701172,
+   152.50047302246094
+  ],
+  "verts": 750,
+  "material": "Cable_Grey"
+ },
+ {
+  "object": "I04_Battery_Lead",
+  "item": "I04",
+  "name": "Signal harnesses (head 10-core, inlet 6-core, battery, fans)",
+  "part_no": "2 × 0.75 mm²",
+  "description": "Aux battery → CCU J5",
+  "subsystem": "Wiring Harness & Fasteners",
+  "code": "I",
+  "qty": 1,
+  "ex1": [
+   0.0,
+   0.0,
+   60.0
+  ],
+  "ex2": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "base": [
+   35.3774528503418,
+   -22.3453426361084,
+   207.67710876464844
+  ],
+  "bbox_min": [
+   10.88510513305664,
+   -45.694091796875,
+   151.96180725097656
+  ],
+  "bbox_max": [
+   59.869895935058594,
+   1.003488540649414,
+   263.39239501953125
+  ],
+  "verts": 390,
+  "material": "Cable_Red"
+ }
+]
